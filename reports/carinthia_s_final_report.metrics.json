@@ -1,0 +1,318 @@
+{
+  "heatmap_baselines": {
+    "global_threshold": {
+      "count": 3490,
+      "mean_dice": 0.5941767929173344,
+      "median_dice": 0.5947359401791467,
+      "mean_iou": 0.43715876514744517,
+      "median_iou": 0.4232200771416259,
+      "mean_precision": 0.5903019820032183,
+      "mean_recall": 0.6597226235329838,
+      "label_macro_dice": 0.5176653391414068,
+      "label_macro_iou": 0.4250930017786452,
+      "by_label": {
+        "1": {
+          "count": 44,
+          "mean_dice": 0.20354938355187457,
+          "mean_iou": 0.13557230146228166,
+          "mean_precision": 0.8628865797045133,
+          "mean_recall": 0.13980857021017376
+        },
+        "2": {
+          "count": 6,
+          "mean_dice": 0.09625981925017084,
+          "mean_iou": 0.06641693434742295,
+          "mean_precision": 0.3444024440401252,
+          "mean_recall": 0.06999000602439853
+        },
+        "3": {
+          "count": 3206,
+          "mean_dice": 0.5838149197786416,
+          "mean_iou": 0.4221823594876098,
+          "mean_precision": 0.559471236517775,
+          "mean_recall": 0.6630164537712282
+        },
+        "4": {
+          "count": 231,
+          "mean_dice": 0.8215725217544264,
+          "mean_iou": 0.7074556260354994,
+          "mean_precision": 0.9674077515081386,
+          "mean_recall": 0.7265724014679136
+        },
+        "5": {
+          "count": 3,
+          "mean_dice": 0.88313005137192,
+          "mean_iou": 0.7938377875604119,
+          "mean_precision": 0.9948393818753113,
+          "mean_recall": 0.7971544916912711
+        }
+      },
+      "by_target_size": {
+        "small": {
+          "count": 1165,
+          "mean_iou": 0.3898708907316321
+        },
+        "medium": {
+          "count": 1162,
+          "mean_iou": 0.4262840146566096
+        },
+        "large": {
+          "count": 1163,
+          "mean_iou": 0.49539335995808415
+        }
+      }
+    },
+    "per_image_oracle": {
+      "count": 3490,
+      "mean_iou": 0.4923804581758326,
+      "median_iou": 0.480611429504309,
+      "mean_dice": 0.6473360021497168,
+      "mean_precision": 0.703435197695804,
+      "mean_recall": 0.6217898889565528,
+      "label_macro_iou": 0.5584969539252913,
+      "by_label": {
+        "1": {
+          "count": 44,
+          "mean_iou": 0.38362497804716467,
+          "mean_dice": 0.5331858503639441,
+          "mean_threshold": 2.3083222887732764
+        },
+        "2": {
+          "count": 6,
+          "mean_iou": 0.34188421302862343,
+          "mean_dice": 0.5051020779772443,
+          "mean_threshold": 2.690504312515259
+        },
+        "3": {
+          "count": 3206,
+          "mean_iou": 0.47349515413069915,
+          "mean_dice": 0.6329566044512309,
+          "mean_threshold": 9.747487593574666
+        },
+        "4": {
+          "count": 231,
+          "mean_iou": 0.7748731987066985,
+          "mean_dice": 0.8690676446055545,
+          "mean_threshold": 5.40237968102162
+        },
+        "5": {
+          "count": 3,
+          "mean_iou": 0.8186072257132709,
+          "mean_dice": 0.8994526147016514,
+          "mean_threshold": 5.903470118840535
+        }
+      }
+    }
+  },
+  "class_macro_mean_iou": 0.5298276662125587,
+  "selector": {
+    "intercept": -2.062768792683566,
+    "top_standardized_coefficients": [
+      {
+        "feature": "adaptive_contained_by_tight",
+        "coefficient": 2.8028022993469905
+      },
+      {
+        "feature": "tight_contained_by_adaptive",
+        "coefficient": -1.9317298184317864
+      },
+      {
+        "feature": "adaptive_edge_alignment",
+        "coefficient": 1.837330561185122
+      },
+      {
+        "feature": "tight_mass_coverage",
+        "coefficient": -1.6443924145298778
+      },
+      {
+        "feature": "geometry_elongation",
+        "coefficient": 1.6098022039553308
+      },
+      {
+        "feature": "tight_low_contamination",
+        "coefficient": -1.5456039667377828
+      },
+      {
+        "feature": "tight_sam_predicted_iou",
+        "coefficient": -1.4332693970342383
+      },
+      {
+        "feature": "tight_edge_alignment",
+        "coefficient": -1.1987337792606014
+      },
+      {
+        "feature": "mask_iou",
+        "coefficient": 1.0673415911828816
+      },
+      {
+        "feature": "residual_mass_fraction",
+        "coefficient": 1.0323208872289753
+      }
+    ]
+  },
+  "sample_analysis": {
+    "improved": 699,
+    "degraded": 63,
+    "unchanged": 2728,
+    "switches": 763,
+    "switch_improved": 699,
+    "switch_degraded": 63,
+    "switch_unchanged": 1,
+    "median_gain": 0.0,
+    "p10_gain": 0.0,
+    "p90_gain": 0.25292424734143815,
+    "oracle_mean_iou": 0.6875324563034648,
+    "oracle_mean_dice": 0.79231741006085,
+    "routing_diagnostics": {
+      "adaptive_chosen_adaptive_better": 699,
+      "adaptive_chosen_tight_better": 63,
+      "adaptive_chosen_tie": 1,
+      "tight_chosen_tight_better": 2585,
+      "tight_chosen_adaptive_better": 131,
+      "tight_chosen_tie": 11
+    },
+    "captured_oracle_headroom": 0.9147933384324172
+  },
+  "metrology": {
+    "tight_component_box": {
+      "valid_count": 3468,
+      "area_abs_rel": {
+        "median": 0.19304547904121466,
+        "p90": 0.9881030381568344,
+        "mean": 0.5940682595585202
+      },
+      "area_bias": {
+        "median": -0.16195027493390737,
+        "p90": 0.7168574856885741,
+        "mean": 0.22141342255548224
+      },
+      "diameter_abs_rel": {
+        "median": 0.10110955705421931,
+        "p90": 0.6741987880464566,
+        "mean": 0.23224680537887266
+      },
+      "major_abs_rel": {
+        "median": 0.09093664851222365,
+        "p90": 3.5472858886078193,
+        "mean": 0.9263089678635977
+      },
+      "minor_abs_rel": {
+        "median": 0.12627603505658383,
+        "p90": 2.3438500364333628,
+        "mean": 0.6311772533921766
+      },
+      "centroid_px": {
+        "median": 1.9958376203949895,
+        "p90": 164.9255673466701,
+        "mean": 36.26757131496925
+      },
+      "component_abs_error": {
+        "median": 0.0,
+        "p90": 10.300000000000182,
+        "mean": 8.41753171856978
+      }
+    },
+    "frozen_selector": {
+      "valid_count": 3479,
+      "area_abs_rel": {
+        "median": 0.18778359511343803,
+        "p90": 0.9430953671523771,
+        "mean": 0.4600055865690946
+      },
+      "area_bias": {
+        "median": -0.1563165022248017,
+        "p90": 0.8032779304365679,
+        "mean": 0.1502716073062623
+      },
+      "diameter_abs_rel": {
+        "median": 0.09816371351806506,
+        "p90": 0.49213510065149135,
+        "mean": 0.18906604169685992
+      },
+      "major_abs_rel": {
+        "median": 0.08884043819092668,
+        "p90": 2.9857309716353955,
+        "mean": 0.7415762426886702
+      },
+      "minor_abs_rel": {
+        "median": 0.12402297330204293,
+        "p90": 2.242229993447659,
+        "mean": 0.5685623369334832
+      },
+      "centroid_px": {
+        "median": 2.023113077849434,
+        "p90": 57.66907248940606,
+        "mean": 16.110204939158667
+      },
+      "component_abs_error": {
+        "median": 0.0,
+        "p90": 3.0,
+        "mean": 1.679505605058925
+      }
+    }
+  },
+  "runtime": {
+    "samples": 250,
+    "median_ms": 31.3,
+    "scope": "previously recorded composite CPU image/mask I/O + heatmap + adaptive mask + features + selector; excludes SAM ViT-H inference",
+    "source": "preserved from the pre-revision final report; no isolated stage timings were recorded"
+  },
+  "qualitative_samples": [
+    {
+      "name": "f63ffe75c5e649daa5abceb26c3b80af",
+      "label": "1",
+      "caption": "Label 1 \u00b7 largest recovered IoU",
+      "selected": "adaptive",
+      "delta": 0.6165029679954468
+    },
+    {
+      "name": "85bec20416ee4570b26f79a349e98153",
+      "label": "3",
+      "caption": "Label 3 \u00b7 largest recovered IoU",
+      "selected": "adaptive",
+      "delta": 0.8593406593406593
+    },
+    {
+      "name": "0ced545c26d74244818914502372e71e",
+      "label": "4",
+      "caption": "Label 4 \u00b7 largest recovered IoU",
+      "selected": "adaptive",
+      "delta": 0.6109202145491116
+    },
+    {
+      "name": "20cc9526c58743019f12544ca3f6ffee",
+      "label": "2",
+      "caption": "Label 2 \u00b7 persistent failure",
+      "selected": "tight_component_box_sam",
+      "delta": 0.0
+    },
+    {
+      "name": "e9cca73be4e742c4848e54622a87907a",
+      "label": "5",
+      "caption": "Label 5 \u00b7 preserved strong tight mask",
+      "selected": "tight_component_box_sam",
+      "delta": 0.0
+    },
+    {
+      "name": "c3d7e9fca8674b58b3b213d3d1dd5840",
+      "label": "3",
+      "caption": "Selector false switch \u00b7 regression",
+      "selected": "adaptive",
+      "delta": -0.519562382707343
+    },
+    {
+      "name": "038ece40c1c242ac8d7519a8f5b40984",
+      "label": "3",
+      "caption": "Selector false switch \u00b7 regression",
+      "selected": "adaptive",
+      "delta": -0.4039469344824649
+    },
+    {
+      "name": "3f67e0086de34946a9cfff0063ccd728",
+      "label": "3",
+      "caption": "Selector false switch \u00b7 regression",
+      "selected": "adaptive",
+      "delta": -0.3908788352213822
+    }
+  ]
+}

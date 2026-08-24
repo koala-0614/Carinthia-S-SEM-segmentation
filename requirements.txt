@@ -1,0 +1,1 @@
+-r training_free/requirements-cpu.txt

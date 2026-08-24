@@ -1,0 +1,41 @@
+"""Reproducible training-free SEM anomaly segmentation."""
+
+from .pipeline import (
+    AdaptiveConfig,
+    DenseBoxPromptConfig,
+    SelectorConfig,
+    DensePromptConfig,
+    ShapeRouterConfig,
+    adaptive_mask,
+    build_reference,
+    create_split_manifest,
+    difference_heatmap,
+    mask_metrics,
+    dense_heatmap_logits,
+    heatmap_coverage_box,
+    dominant_component_geometry,
+    predict_dense_box_sam,
+    predict_dense_sam,
+    predict_shape_routed_sam,
+    should_use_component_box,
+)
+
+__all__ = [
+    "ShapeRouterConfig",
+    "AdaptiveConfig",
+    "DenseBoxPromptConfig",
+    "DensePromptConfig",
+    "SelectorConfig",
+    "adaptive_mask",
+    "build_reference",
+    "dominant_component_geometry",
+    "create_split_manifest",
+    "difference_heatmap",
+    "predict_shape_routed_sam",
+    "should_use_component_box",
+    "dense_heatmap_logits",
+    "heatmap_coverage_box",
+    "predict_dense_box_sam",
+    "predict_dense_sam",
+    "mask_metrics",
+]

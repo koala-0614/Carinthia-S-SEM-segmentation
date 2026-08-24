@@ -1,0 +1,49 @@
+# Python environments and caches
+.venv/
+.venv_cpu/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+
+# Local IDE/OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.codex/
+.agents/
+
+# Upstream data and model weights (download separately)
+data/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Generated experiment artifacts
+outputs_*/
+heatmaps/output/
+sam_feedback/output/
+exports_existing/
+*.log
+*.part
+*.tar
+*.tar.gz
+
+# Local research coordination notes
+HANDOFF.md
+plan.md
+
+# Keep the curated, self-contained report bundle
+!reports/
+!reports/carinthia_s_final_report.html
+!reports/carinthia_s_final_report.md
+!reports/carinthia_s_final_report.metrics.json
